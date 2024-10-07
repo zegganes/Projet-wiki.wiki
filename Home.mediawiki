@@ -1,4 +1,4 @@
-                                                          Les Jeux olympiques
+::'''''Les Jeux olympiques'''''
 
 
 Les '''Jeux olympiques''' est un événement sportif majeur international regroupant de nombreux sports différents que ce soit des sports d'été ou bien d'hiver. Pour être plus précis, il y a exactement 51 disciplines d'été pour seulement 16 disciplines d'hiver.
@@ -9,7 +9,7 @@ En remontant dans l'histoire de ces jeux, on peut constater qu'ils se déroulaie
 
 :* '''''Organisation'''''
 
-Aujourd'hui, les Jeux olympiques d'été se déroulent tous les 4 ans tout comme les Jeux olympiques d'hiver, mais l'intervalle entre les jeux d'hiver et les jeux d'été est de seulement deux ans. Chaque Jeux olympiques est accueilli par '''un pays différent''' et plus particulièrement par une ville différente par exemple en 2024 les Jeux olympiques se sont déroulé en France et la ville hôte étaient Paris alors qu'en 2028, ce sera aux Etats Unis et la ville hôte sera Los Angeles. C'est exactement le même fonctionnement pour les Jeux olympiques d'hiver qui en 2022 c'était dérouler en Chine à Pékin et en 2026, ce sera à Milan en Italie.
+De nos jours, <u>les Jeux olympiques d'été se déroulent tous les 4 ans tout comme les Jeux olympiques d'hiver, mais l'intervalle entre les jeux d'hiver et les jeux d'été est de seulement deux ans</u>. Chaque Jeux olympiques est accueilli par '''un pays différent''' et plus particulièrement par une ville différente par exemple en 2024 les Jeux olympiques se sont déroulé en France et la ville hôte étaient Paris alors qu'en 2028, ce sera aux Etats Unis et la ville hôte sera Los Angeles. C'est exactement le même fonctionnement pour les Jeux olympiques d'hiver qui en 2022 c'était dérouler en Chine à Pékin et en 2026, ce sera à Milan en Italie.
 
 :* '''''Impact Economique'''''
 
